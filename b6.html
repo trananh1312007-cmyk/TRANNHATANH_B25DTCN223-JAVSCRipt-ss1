@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tạo mã sách thư viện</title>
+</head>
+
+<body>
+
+<h2>Tạo mã sách</h2>
+
+<script>
+
+let tenSach = prompt("Nhập tên sách:");
+let soThuTu = prompt("Nhập số thứ tự của sách:");
+
+
+let tenSachChuanHoa = tenSach.trim();
+
+tenSachChuanHoa = tenSachChuanHoa.toUpperCase();
+
+soThuTu = Number(soThuTu);
+
+let maSach = `LIB-${tenSachChuanHoa}-${soThuTu}`;
+
+console.log("Tên sách gốc:", tenSach);
+console.log("Mã sách sau chuẩn hóa:", maSach);
+
+</script>
+
+</body>
+</html>
